@@ -9,9 +9,15 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
+<<<<<<< HEAD
 	<artifactId>springstart03-7-helloworld-2-countup</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>SpringStart03-7-こんにちは世界</name>
+=======
+	<artifactId>SpringStart03-7-HelloPage-2</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>SpringStart03-7-HelloPage-2</name>
+>>>>>>> 65eddf7145d40b78c6b84c2738379e2bb897d20a
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>

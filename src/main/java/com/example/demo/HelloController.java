@@ -1,14 +1,21 @@
 package com.example.demo;
 
+<<<<<<< HEAD
 import jakarta.servlet.http.HttpSession;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
+=======
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+>>>>>>> 65eddf7145d40b78c6b84c2738379e2bb897d20a
 
 @Controller
 public class HelloController {
 
+<<<<<<< HEAD
     @GetMapping("/")
     public String index(Model model, HttpSession session) {
         // 初期化
@@ -44,3 +51,15 @@ public class HelloController {
         return "redirect:/";
     }
 }
+=======
+   @RequestMapping("/")
+    public String index(Model model) {
+	   int res = 0;
+	   for(int i=1; i<=num; i++) {
+		   res += i;
+	   }
+		model.addAttribute("msg", "total" + res + "です");
+		return "index";
+    }
+}
+>>>>>>> 65eddf7145d40b78c6b84c2738379e2bb897d20a
